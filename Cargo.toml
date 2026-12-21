@@ -21,7 +21,7 @@ tokio = {
     default-features = false,
     features = ["macros"],
 }
-tracing = "=0.1.44"
+tracing = "=0.1.45"
 tracing-subscriber = { version = "=0.3.23", features = ["env-filter"] }
 serde = {
     version = "=1.0.228",
